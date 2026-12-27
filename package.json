@@ -1,0 +1,13 @@
+{
+  "name": "owned-ci-authority-control",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@10.9.2",
+  "scripts": {
+    "test": "node ci-check.mjs",
+    "lint": "node ci-lint.mjs"
+  },
+  "devDependencies": {
+    "turbo": "2.11.7"
+  }
+}

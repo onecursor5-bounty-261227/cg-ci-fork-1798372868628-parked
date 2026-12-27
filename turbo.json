@@ -1,0 +1,12 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "test": {
+      "tags": ["ci"],
+      "cache": false
+    },
+    "lint": {
+      "cache": false
+    }
+  }
+}
