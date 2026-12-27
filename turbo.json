@@ -2,8 +2,13 @@
   "$schema": "https://turborepo.com/schema.json",
   "tasks": {
     "test": {
-      "tags": ["ci"],
-      "cache": false
+      "tags": [
+        "ci"
+      ],
+      "cache": false,
+      "passThroughEnv": [
+        "OWNED_CI_REPOSITORY_CANARY"
+      ]
     },
     "lint": {
       "cache": false
